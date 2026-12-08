@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --ms-ink: #0D0D0D;
+  --ms-ink-80: rgba(13, 13, 13, 0.8);
+  --ms-ink-55: rgba(13, 13, 13, 0.55);
+  --ms-ink-12: rgba(13, 13, 13, 0.12);
+  --ms-cream: #F5F2EA;
+  --ms-surface: #FFFFFF;
+  --ms-sand: #EDE6D6;
+  --ms-champagne: #EFE9DC;
+  --ms-beige: #DDD3BE;
+  --ms-border: #E2DACA;
+  --ms-muted: #6B6257;
+  --ms-gold: #CBA361;
+  --ms-earth: #88663D;
+  --ms-sale: #BE2817;
+  --ms-free: #157246;
+  --ms-espresso: #1A130C;
+  --ms-espresso-lift: #221A11;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--ms-cream);
+    color: var(--ms-ink);
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Pleated Crimson Silk-Velvet Curtain Texture matching the signature Atelier Reveal */
+.velvet-curtain-left {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #4a0710 0%,
+      #7c1420 4.5%,
+      #b53242 9%,
+      #891724 13%,
+      #4e0811 16.5%
+    );
+  box-shadow: inset -28px 0 60px rgba(18, 2, 4, 0.72), 16px 0 42px rgba(0, 0, 0, 0.5);
+}
+
+.velvet-curtain-right {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #4e0811 0%,
+      #891724 3.5%,
+      #b53242 7.5%,
+      #7c1420 12%,
+      #4a0710 16.5%
+    );
+  box-shadow: inset 28px 0 60px rgba(18, 2, 4, 0.72), -16px 0 42px rgba(0, 0, 0, 0.5);
+}
+
+.velvet-sheen {
+  background: radial-gradient(
+    ellipse 85% 65% at 50% 42%,
+    rgba(255, 200, 195, 0.2) 0%,
+    rgba(130, 18, 32, 0.08) 52%,
+    rgba(22, 3, 6, 0.58) 100%
+  );
+}
+
+.gold-foil-text {
+  background: linear-gradient(180deg, #F6E2A8 0%, #D9B061 48%, #9D7333 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.55));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

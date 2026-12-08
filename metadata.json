@@ -1,0 +1,6 @@
+{
+  "name": "Mahira Select",
+  "description": "Curated Indian dresses for women: Anarkali gowns, hand-drawn Kalamkari suit sets, kurta palazzo dresses, and festive lehengas. Delivered across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
